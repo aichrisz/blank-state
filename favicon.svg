@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#120a1d"/>
+  <!-- corner-bracket mark: the "blank" name -->
+  <path d="M25 17 H14 V47 H25" fill="none" stroke="#ff2f7e" stroke-width="4" stroke-linecap="square"/>
+  <path d="M28 23 H21 V41 H28" fill="none" stroke="#ff2f7e" stroke-width="2.5" stroke-linecap="square"/>
+  <path d="M39 17 H50 V47 H39" fill="none" stroke="#3fe3ff" stroke-width="4" stroke-linecap="square"/>
+  <path d="M36 23 H43 V41 H36" fill="none" stroke="#3fe3ff" stroke-width="2.5" stroke-linecap="square"/>
+  <rect x="29" y="29" width="6" height="6" fill="#ffc44d"/>
+</svg>
